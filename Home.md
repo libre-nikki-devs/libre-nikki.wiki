@@ -6,7 +6,7 @@ Welcome to the Libre Nikki Wiki!
 
 Move / Navigate the menu
 
-**Enter / Space / Z / E:**
+**Enter / Numpad Enter / Space / Z / E:**
 
 Accept / Interact / Act (when hold)
 
