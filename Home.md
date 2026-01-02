@@ -2,18 +2,13 @@ Welcome to the Libre Nikki Wiki!
 
 ## Controls
 
-**Arrow keys / Numpad 2468 keys / WASD keys / HJKL keys:**
-
-Move / Navigate the menu
-
-**Enter / Numpad Enter / Space / Z / E:**
-
-Accept / Interact / Act (when hold)
-
-**Escape / Numpad 0 / X / C / V / B / N:**
-
-Cancel / Open the player's menu / Unequip the current effect (when hold)
-
-**F:**
-
-Fast Forward (when hold; in debug builds only)
+<dl>
+<dt>Arrow keys / Numpad 2468 keys / WASD keys / HJKL keys<dt>
+<dd>Move / Navigate the menu<dd>
+<dt>Enter / Numpad Enter / Space / Z / E</dt>
+<dd>Accept / Interact / Act (when hold)</dd>
+<dt>Escape / Numpad 0 / X / C / V / B / N</dt>
+<dd>Cancel / Open the player's menu / Unequip the current effect (when hold)</dd>
+<dt>F</dt>
+<dd>Fast Forward (when hold; in debug builds only)</dd>
+</dl>
