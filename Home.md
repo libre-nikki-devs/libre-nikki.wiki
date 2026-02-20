@@ -3,7 +3,7 @@ Welcome to the Libre Nikki Wiki!
 ## Controls
 
 <dl>
-<dt>Arrow keys / Numpad 2468 keys / WASD keys / HJKL keys<dt>
+<dt>Arrow keys / Numpad 2468 keys / WASD keys / HJKL keys</dt>
 <dd>Move / Navigate the menu<dd>
 <dt>Enter / Numpad Enter / Space / Z / E</dt>
 <dd>Accept / Interact / Act (when hold)</dd>
