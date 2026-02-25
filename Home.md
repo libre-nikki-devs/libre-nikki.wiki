@@ -13,4 +13,6 @@ Welcome to the Libre Nikki Wiki!
 <dd>Take a screenshot</dd>
 <dt>F</dt>
 <dd>Fast Forward (when hold; in debug builds only)</dd>
+<dt>O</dt>
+<dd>Take a mapshot (in debug builds only)</dd>
 </dl>
