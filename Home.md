@@ -30,7 +30,7 @@ pinching her cheek.
 <dt>Enter / Numpad Enter / Space / Z / E</dt>
 <dd>Accept / Interact / Act (when hold)</dd>
 <dt>Escape / Numpad 0 / X / C / V / B / N</dt>
-<dd>Cancel / Open the player's menu / Unequip the current effect (when hold)</dd>
+<dd>Cancel / Open the Player Menu / Unequip the current effect (when hold)</dd>
 <dt>P</dt>
 <dd>Take a screenshot</dd>
 <dt>F</dt>
