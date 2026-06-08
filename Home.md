@@ -17,7 +17,7 @@ the dream worlds the game has to offer.
 
 Sakutsuki can explore the dream worlds freely. Some locations might contain
 effects. Once collected, they can be equipped from the Player Menu at any time
-while Sakutsuki is dreaming and each of them has a unique ability.
+while Sakutsuki is dreaming.
 
 While dreaming, Sakutsuki can wake herself up and leave the dream universe by
 pinching her cheek.
